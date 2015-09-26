@@ -1,1 +1,1 @@
-Nothing here, I will collect useful information about the application, core and plugin development here at some later point of development.
+* [[Plugin Development]]
